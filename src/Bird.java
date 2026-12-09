@@ -14,6 +14,6 @@ class Bird extends Pet {
     }
 
     public void sing() {
-        System.out.println(name + “ (“ + species + “) sings a cheerful tune: Tweet tweet!”);
+        System.out.println(name + "(\\_/\\\\o<) sings a cheerful tune: Tweet tweet!");
     }
 }
