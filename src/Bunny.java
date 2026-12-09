@@ -3,9 +3,9 @@ class Bunny extends Pet {
     private boolean isFluffy;
     private double earSize;
 
-    public Bunny(String name, int age, boolean isIndoor, String color,
+    public Bunny(String name,
                  double hopSpeed, boolean isFluffy, double earSize) {
-        super(name, age, isIndoor, color);
+        super(name);
         this.hopSpeed = hopSpeed;
         this.isFluffy = isFluffy;
         this.earSize = earSize;
@@ -13,6 +13,6 @@ class Bunny extends Pet {
 
     public void hop() {
         String fluff = isFluffy ? “fluffy “ : “”;
-        System.out.println(name + “ (“ + fluff + “bunny) hops around!”);
+        System.out.println(name + “ (> . <) hops around!”);
     }
 }

@@ -4,9 +4,9 @@ class Bird extends Pet {
     private boolean canFly;
     private String species;
 
-    public Bird(String name, int age, boolean isIndoor, String color,
+    public Bird(String name,
                 double wingspan, boolean canTalk, boolean canFly, String species) {
-        super(name, age, isIndoor, color);
+        super(name);
         this.wingspan = wingspan;
         this.canTalk = canTalk;
         this.canFly = canFly;

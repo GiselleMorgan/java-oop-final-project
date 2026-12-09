@@ -1,7 +1,7 @@
 public class Pet{
     //class vars (name, weight)
     //assigned by user
-    private String name;
+    public String name;
 
     //scaled needs
     private int hunger;
