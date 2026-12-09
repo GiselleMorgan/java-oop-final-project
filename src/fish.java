@@ -12,14 +12,11 @@ public class Fish extends Pet {
     }
 
     public void blowBubbles() {
-        happiness = clamp(happiness + 8);
         System.out.println(name + " (<°))))><) blows tiny bubbles in the " +
                            waterType + " tank (" + tankSize + " gal)!");
     }
     @Override
     public void water() {
-        thirst = clamp(thirst - 20);
-        happiness = clamp(happiness + 10);
         System.out.println("You refreshed " + name + "'s " + waterType + " tank water!");
     }
 

@@ -10,7 +10,6 @@ public class Cat extends Pet {
     }
 
     public void meow() {
-        happiness = clamp(happiness + 5);
         String bellSound = hasBell ? " (jingle jingle)" : "";
         System.out.println(name +  (" + breed + ") + bellSound + ": Meow~");
     }   

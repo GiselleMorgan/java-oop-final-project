@@ -12,7 +12,7 @@ public class Dog extends Pet {
         this.knowsFetch = knowsFetch;
     }
     public void bark() {
-        happiness = clamp(happiness + 5);
+        
         System.out.println(name + " (" + breed + ") barks at volume " + barkVolume + "/10: Woof!");
     }
 
@@ -20,8 +20,8 @@ public class Dog extends Pet {
     public void play() {
         super.play();
         if (knowsFetch) {
-            happiness = clamp(happiness + 10);
-            System.out.println(name + " brings the ball back from fetch! Extra happiness boost!");
+            
+            System.out.println(name + " brings the ball back from fetch!");
         }
     }
 
