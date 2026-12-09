@@ -2,22 +2,22 @@ public class Cat extends Pet {
     private String breed;
     private boolean hasBell;
 
-    public Cat(String name, int age, boolean isIndoor, String color,
+    public Cat(String name,
                String breed, boolean hasBell) {
-        super(name, age, isIndoor, color);
+        super(name);
         this.breed = breed;
         this.hasBell = hasBell;
     }
 
     public void meow() {
         String bellSound = hasBell ? " (jingle jingle)" : "";
-        System.out.println(name +  (" + breed + ") + bellSound + ": Meow~");
+        System.out.println(name + "(=^･ω･^=)" + bellSound + ": Meow~");
     }   
 
     @Override
     public void sleep() {
         super.sleep();
-        System.out.println(name + " curls up into a cozy loaf and purrs.");
+        System.out.println(name + " curls up into a cozy loaf and purrs. =^._.^=");
     }
     public String getBreed() { return breed; }
     public boolean isHasBell() { return hasBell; }

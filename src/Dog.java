@@ -3,17 +3,17 @@ public class Dog extends Pet {
     private int barkVolume;
     private boolean knowsFetch;
 
-    public Dog(String name, int age, boolean isIndoor, String color,
+    public Dog(String name,
                String breed, int barkVolume, boolean knowsFetch) 
                {
-        super(name, age, isIndoor, color);
+        super(name);
         this.breed = breed;
         this.barkVolume = barkVolume;
         this.knowsFetch = knowsFetch;
     }
     public void bark() {
         
-        System.out.println(name + " (" + breed + ") barks at volume " + barkVolume + "/10: Woof!");
+        System.out.println(name + " (U・ᴥ・U) barks at volume " + barkVolume + "/10: Woof!");
     }
 
     @Override

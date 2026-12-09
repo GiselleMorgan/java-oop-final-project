@@ -12,7 +12,7 @@ public class Pet{
     public Pet(String name){
         this.name = name;
         this.hunger = 5;
-        this.energy = 10
+        this.energy = 10;
     }
 
     //class methods (feed, play, rest)
