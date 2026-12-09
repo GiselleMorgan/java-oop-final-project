@@ -14,6 +14,21 @@ class Bird extends Pet {
     }
 
     public void sing() {
-        System.out.println(name + "(\\_/\\\\o<) sings a cheerful tune: Tweet tweet!");
+        System.out.println(getName() + "(\\_/\\\\o<) sings a cheerful tune: Tweet tweet!");
     }
+
+    @Override
+    public void sleep() {
+        super.sleep();
+        System.out.println(getName() + " chirps instead of snoring");
+    }
+    @Override
+    public String petInfo() {
+    return "Bird{name='" + getName() +
+           "', wingspan=" + wingspan +
+           "cm , canTalk=" + canTalk +
+           ", canFly=" + canFly +
+           ", species='" + species +
+           "'}";
+}
 }

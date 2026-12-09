@@ -13,7 +13,7 @@ public class Dog extends Pet {
     }
     public void bark() {
         
-        System.out.println(name + " (U・ᴥ・U) barks at volume " + barkVolume + "/10: Woof!");
+        System.out.println(getName() + " (U・ᴥ・U) barks at volume " + barkVolume + "/10: Woof!");
     }
 
     @Override
@@ -21,11 +21,28 @@ public class Dog extends Pet {
         super.play();
         if (knowsFetch) {
             
-            System.out.println(name + " brings the ball back from fetch!");
+            System.out.println(getName() + " brings the ball back from fetch!");
         }
     }
+
+    @Override
+    public void sleep() {
+        super.sleep();
+        System.out.println(getName() + " catches some Zzzzs");
+    }
+
+    @Override
+    public String petInfo() {
+    return "Dog{name='" + getName() +
+           "', breed='" + breed +
+           "', barkVolume=" + barkVolume +
+           ", knowsFetch=" + knowsFetch +
+           "}";
+}
 
     public String getBreed() { return breed; }
     public int getBarkVolume() { return barkVolume; }
     public boolean isKnowsFetch() { return knowsFetch; }
+
+
 }

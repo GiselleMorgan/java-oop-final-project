@@ -12,7 +12,20 @@ class Bunny extends Pet {
     }
 
     public void hop() {
-        String fluff = isFluffy ? "fluffy " : "";
-        System.out.println(name + " (> . <) hops around!");
+        System.out.println(getName() + " (> . <) hops around at " + hopSpeed );
     }
+    @Override
+    public void sleep() {
+        super.sleep();
+        System.out.println(getName() + " dreams about carrots!");
+    }
+
+    @Override
+    public String petInfo() {
+    return "Bunny{name='" + getName() +
+           "', hopSpeed=" + hopSpeed +
+           "mph, isFluffy=" + isFluffy +
+           ", earSize=" + earSize +
+           " cm }";
+}
 }

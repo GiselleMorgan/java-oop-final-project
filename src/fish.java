@@ -12,13 +12,26 @@ public class Fish extends Pet {
     }
 
     public void blowBubbles() {
-        System.out.println(name + " (<°))))><) blows tiny bubbles in the " +
+        System.out.println(getName() + " (<°))))><) blows tiny bubbles in the " +
                            waterType + " tank (" + tankSize + " gal)!");
     }
     
     public void water() {
-        System.out.println("You refreshed " + name + "'s " + waterType + " tank water!");
+        System.out.println("You refreshed " + getName() + "'s " + waterType + " tank water!");
     }
+    @Override
+    public void sleep() {
+        super.sleep();
+        System.out.println(getName() + " sleeps peacefully in their tank.");
+    }
+    @Override
+    public String petInfo() {
+    return "Fish{name='" + getName() +
+           "', waterType='" + waterType +
+           "', swimSpeed=" + swimSpeed +
+           ", tankSize=" + tankSize +
+           "}";
+}
 
     public String getWaterType() { return waterType; }
     public int getSwimSpeed() { return swimSpeed; }

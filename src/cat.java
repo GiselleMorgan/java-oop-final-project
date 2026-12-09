@@ -11,14 +11,22 @@ public class Cat extends Pet {
 
     public void meow() {
         String bellSound = hasBell ? " (jingle jingle)" : "";
-        System.out.println(name + "(=^･ω･^=)" + bellSound + ": Meow~");
+        System.out.println(getName() + "(=^･ω･^=)" + bellSound + ": Meow~");
     }   
 
     @Override
     public void sleep() {
         super.sleep();
-        System.out.println(name + " curls up into a cozy loaf and purrs. =^._.^=");
+        System.out.println(getName() + " curls up into a cozy loaf and purrs. =^._.^=");
     }
     public String getBreed() { return breed; }
     public boolean isHasBell() { return hasBell; }
+
+    @Override
+    public String petInfo() {
+    return "Cat{name='" + getName() +
+           "', breed='" + breed +
+           "', hasBell=" + hasBell +
+           "}";
+}
 }

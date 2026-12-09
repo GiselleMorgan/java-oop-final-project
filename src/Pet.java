@@ -1,7 +1,7 @@
 public class Pet{
     //class vars (name, weight)
     //assigned by user
-    public String name;
+    private String name;
 
     //scaled needs
     private int hunger;
@@ -50,6 +50,11 @@ public class Pet{
            energy+=5;
         }
     }
+
+    
+    public String petInfo() {
+    return "Pet{name='" + getName() + "'}";
+}
 
     //getter methods
     
