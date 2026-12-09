@@ -2,7 +2,6 @@ public class Pet{
     //class vars (name, weight)
     //assigned by user
     private String name;
-    private double weight;
 
     //scaled needs
     private int hunger;
@@ -11,9 +10,8 @@ public class Pet{
 
 
     //constructor
-    public Pet(String name, double weight){
+    public Pet(String name){
         this.name = name;
-        this.weight = weight;
         this.hunger = 5;
         this.energy = 10
         this.happiness = 10;
@@ -29,7 +27,6 @@ public class Pet{
         } else {
             hunger-=3;
         }
-        weight += 0.5; //gains weight
         System.out.println(name + "snacks happily! Hunger: " + hunger);
     }
 
@@ -44,12 +41,6 @@ public class Pet{
             hunger = 10;
         } else {
             hunger+=2;
-        }
-        weight = Math.max(0, weight - 0.2);
-        if (weight - 0.2 < 0){
-            weight = 0;
-        } else {
-            weight-=0.2;
         }
         System.out.println(name + " had fun playing with you! Energy: " + energy + ", Hunger: " + hunger);
     }
@@ -66,9 +57,6 @@ public class Pet{
     
     public String getName(){
         return name;
-    }
-    public double getWeight(){
-        return weight;
     }
     public int getHunger(){
         return hunger;
