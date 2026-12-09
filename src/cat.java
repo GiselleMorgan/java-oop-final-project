@@ -9,7 +9,11 @@ public class Cat extends Pet {
         this.hasBell = hasBell;
     }
 
-    // gotta do meow 
+    public void meow() {
+        happiness = clamp(happiness + 5);
+        String bellSound = hasBell ? " (jingle jingle)" : "";
+        System.out.println(name +  (" + breed + ") + bellSound + ": Meow~");
+    }   
 
     @Override
     public void sleep() {

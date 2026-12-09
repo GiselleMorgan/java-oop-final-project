@@ -12,11 +12,20 @@ public class Dog extends Pet {
         this.knowsFetch = knowsFetch;
     }
     public void bark() {
-        // Gotta work on this
+        happiness = clamp(happiness + 5);
+        System.out.println(name + " (" + breed + ") barks at volume " + barkVolume + "/10: Woof!");
     }
 
     @Override
     public void play() {
         super.play();
-        if (knowsFetch)
+        if (knowsFetch) {
+            happiness = clamp(happiness + 10);
+            System.out.println(name + " brings the ball back from fetch! Extra happiness boost!");
         }
+    }
+
+    public String getBreed() { return breed; }
+    public int getBarkVolume() { return barkVolume; }
+    public boolean isKnowsFetch() { return knowsFetch; }
+}

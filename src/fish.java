@@ -1,15 +1,16 @@
 public class Fish extends Pet {
     private String waterType;
     private int swimSpeed;
-    private double tankSize; // in gallons
+    private double tankSize; 
 
     public Fish(String name, int age, boolean isIndoor, String color,
                 String waterType, int swimSpeed, double tankSize) {
-        super(name, age, true, color);
+        super(name, age, true, color); 
         this.waterType = waterType;
         this.swimSpeed = swimSpeed;
         this.tankSize = tankSize;
     }
+
     public void blowBubbles() {
         happiness = clamp(happiness + 8);
         System.out.println(name + " (<°))))><) blows tiny bubbles in the " +
@@ -17,7 +18,6 @@ public class Fish extends Pet {
     }
     @Override
     public void water() {
-        // For a fish, "watering" can refresh the tank water quality
         thirst = clamp(thirst - 20);
         happiness = clamp(happiness + 10);
         System.out.println("You refreshed " + name + "'s " + waterType + " tank water!");
