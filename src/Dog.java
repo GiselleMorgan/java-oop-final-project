@@ -36,7 +36,10 @@ public class Dog extends Pet {
            ", knowsFetch=" + knowsFetch +
            "}";
 }
-
+@Override
+public String getExtra() {
+    return breed + "|" + knowsFetch;
+}
     public String getBreed() { return breed; }
    
     public boolean isKnowsFetch() { return knowsFetch; }

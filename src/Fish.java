@@ -25,6 +25,10 @@ public class Fish extends Pet {
         System.out.println(getName() + " sleeps peacefully in their tank.");
     }
     @Override
+public String getExtra() {
+    return waterType + "|" + swimSpeed + "|" + tankSize;
+}
+    @Override
     public String petInfo() {
     return "Fish{name='" + getName() +
            "', waterType='" + waterType +

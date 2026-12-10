@@ -23,6 +23,10 @@ class Bird extends Pet {
         System.out.println(getName() + " chirps instead of snoring");
     }
     @Override
+public String getExtra() {
+    return wingspan + "|" + canTalk + "|" + canFly + "|" + species;
+}
+    @Override
     public String petInfo() {
     return "Bird{name='" + getName() +
            "', wingspan=" + wingspan +

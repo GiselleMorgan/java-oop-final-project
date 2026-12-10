@@ -29,8 +29,15 @@ public class User{
         strikes++;
         System.out.println(name + " now has " + strikes + " strike(s).");
     }
+    public void setPets(List<Pet> pets) {
+    this.pets = pets;
+    this.numberOfPets = pets.size();
+}
 
     //getters
+    public List<Pet> getPets() {
+        return pets;
+    }
     public String getName(){
         return name;
     }

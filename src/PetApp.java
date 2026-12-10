@@ -7,31 +7,39 @@ public class PetApp {
         System.out.println("Welcome to our Pet App!");
     }
 
-    public static void main(String[] args) {
-        Scanner input = new Scanner(System.in); //
-        UserDB.createTable(); //make table for users
-        new PetApp(); //create instance of petapp
+public static void main(String[] args) {
+    Scanner input = new Scanner(System.in);
+    UserDB.createTable();   // table for users
+    PetDB.createTable();    // table for pets
+    new PetApp();           // welcome message
 
-        // log in or create a profile
-        System.out.print("Enter your name: ");
-        String userName = input.nextLine();
-        User user = UserDB.getUser(userName);
-        if (user == null) {
-            user = new User(userName);
-            System.out.println("New profile created for " + userName + "!");
-        } else {
-            System.out.println("Welcome back! " + user);
-        }
-
-        // create a pet
-        Pet pet = createPet(input);
-        user.addPet(pet);
-        UserDB.saveUser(user);
-
-        System.out.println(pet.petInfo());
-        pet.play();
-        pet.feed();
+    // log in or create a profile
+    System.out.print("Enter your name: ");
+    String userName = input.nextLine();
+    User user = UserDB.getUser(userName);
+    if (user == null) {
+        user = new User(userName);
+        System.out.println("New profile created for " + userName + "!");
+    } else {
+        user.setPets(PetDB.getPets(userName));   // load their saved pets
+        System.out.println("Welcome back! " + user);
     }
+
+    // only make a pet automatically if they have none
+    if (user.getPets().isEmpty()) {
+        user.addPet(createPet(input));
+    } else {
+        System.out.print("Adopt a new pet? (y/n): ");
+        if (input.nextLine().trim().equalsIgnoreCase("y")) {
+            user.addPet(createPet(input));
+        }
+    }
+
+    PetMenu.run(input, user);   // the game happens here
+
+    UserDB.saveUser(user);
+    PetDB.savePets(user);       // saves each pet's hunger and energy too
+}
 
     // Asks the user what kind of pet they want, then builds the right subclass
     private static Pet createPet(Scanner input) {
@@ -45,6 +53,7 @@ public class PetApp {
             System.out.println("5) Bird");
             System.out.print("Choice: ");
             choice = input.nextInt();
+            input.nextLine(); 
             if (choice < 1 || choice > 5) {
                 System.out.println("Please enter 1, 2, 3, 4 or 5.");
             }

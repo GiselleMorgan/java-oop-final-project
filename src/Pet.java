@@ -57,6 +57,13 @@ public abstract class Pet{
 }
 
     //getter methods
+    public String getType() { return getClass().getSimpleName(); }  // "Dog", "Cat"...
+public String getExtra() { return ""; }                         // subclasses override this
+
+public void setStats(int hunger, int energy) {                  // restores saved stats
+    this.hunger = hunger;
+    this.energy = energy;
+}
     
     public String getName(){
         return name;

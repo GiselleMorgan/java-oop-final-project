@@ -18,6 +18,10 @@ public class Cat extends Pet {
         super.sleep();
         System.out.println(getName() + " curls up into a cozy loaf and purrs. =^._.^=");
     }
+    @Override
+public String getExtra() {
+    return breed + "|" + hasBell;
+}
     public String getBreed() { return breed; }
     public boolean isHasBell() { return hasBell; }
 

@@ -19,7 +19,10 @@ class Bunny extends Pet {
         super.sleep();
         System.out.println(getName() + " dreams about carrots!");
     }
-
+@Override
+public String getExtra() {
+    return hopSpeed + "|" + isFluffy + "|" + earSize;
+}
     @Override
     public String petInfo() {
     return "Bunny{name='" + getName() +
