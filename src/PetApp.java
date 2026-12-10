@@ -62,19 +62,19 @@ public class PetApp {
         if (choice == 1){
         System.out.print("Breed: ");
         par1 = input.nextLine();
-        System.out.print("Knows how to fetch?: ");
+        System.out.print("Knows how to fetch? (true or false): ");
         par2 = input.nextBoolean();
         } else if (choice == 2){
         System.out.print("Breed: ");
         par1 = input.nextLine();
-        System.out.print("Has a bell?: ");
+        System.out.print("Has a bell? (true or false): ");
         par2 = input.nextBoolean();
         }  else if (choice == 5){
             System.out.print("Species ");
         par1 = input.nextLine();
-        System.out.print("Can fly?: ");
+        System.out.print("Can fly? (true or false): ");
         par4 = input.nextBoolean();
-        System.out.print("Can talk?: ");
+        System.out.print("Can talk? (true or false): ");
         par2 = input.nextBoolean();
         System.out.print("Wingspan: ");
         par3 = input.nextDouble();
@@ -82,7 +82,7 @@ public class PetApp {
         else if (choice == 3){
         System.out.print("Hop Speed (mph): ");
         par3 = input.nextDouble();
-        System.out.print("Is fluffy?: ");
+        System.out.print("Is fluffy? (true or false): ");
         par4 = input.nextBoolean();
         System.out.print("Ear size (cm): ");
         par5 = input.nextDouble();
@@ -100,10 +100,10 @@ public class PetApp {
     case 1:  pet = new Dog(petName, par1, par2);  break;
     case 2:  pet = new Cat(petName, par1, par2);  break;
     case 5:  pet = new Bird(petName,par3, par2, par4, par1); break;
-    case 3:  pet = new Bunny(petName, par3, par2, par5); break;
+    case 3:  pet = new Bunny(petName, par3, par4, par5); break;
     default: pet = new Fish(petName, par1, par6, par5); break;
     
-} 
-addPet(pet);
+}
+    return pet;
     }
 }
