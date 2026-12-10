@@ -50,6 +50,7 @@ public abstract class Pet{
            energy+=5;
         }
     }
+    public abstract void specialAction();
 
     
     public String petInfo() {

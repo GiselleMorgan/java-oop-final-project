@@ -9,6 +9,10 @@ public class Dog extends Pet {
         this.breed = breed;
         this.knowsFetch = knowsFetch;
     }
+    @Override
+    public void specialAction() {
+    bark();
+}
     public void bark() {
         
         System.out.println(getName() + " (U・ᴥ・U) barks: Woof!");

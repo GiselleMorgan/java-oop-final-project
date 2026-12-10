@@ -12,6 +12,10 @@ class Bird extends Pet {
         this.canFly = canFly;
         this.species = species;
     }
+    @Override
+public void specialAction() {
+    sing();
+}
 
     public void sing() {
         System.out.println(getName() + "(\\_/\\\\o<) sings a cheerful tune: Tweet tweet!");

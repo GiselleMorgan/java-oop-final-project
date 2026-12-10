@@ -7,6 +7,10 @@ public class Cat extends Pet {
         this.breed = breed;
         this.hasBell = hasBell;
     }
+    @Override
+public void specialAction() {
+    meow();
+}
 
     public void meow() {
         String bellSound = hasBell ? " (jingle jingle)" : "";

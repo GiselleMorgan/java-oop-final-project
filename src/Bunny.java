@@ -10,6 +10,10 @@ class Bunny extends Pet {
         this.isFluffy = isFluffy;
         this.earSize = earSize;
     }
+    @Override
+public void specialAction() {
+    hop();
+}
 
     public void hop() {
         System.out.println(getName() + " (> . <) hops around at " + hopSpeed );

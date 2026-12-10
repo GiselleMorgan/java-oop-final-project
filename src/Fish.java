@@ -10,15 +10,19 @@ public class Fish extends Pet {
         this.swimSpeed = swimSpeed;
         this.tankSize = tankSize;
     }
+    @Override
+public void specialAction() {
+    blowBubbles();
+}
 
     public void blowBubbles() {
         System.out.println(getName() + " (<°))))><) blows tiny bubbles in the " +
                            waterType + " tank (" + tankSize + " gal)!");
     }
     
-    public void water() {
-        System.out.println("You refreshed " + getName() + "'s " + waterType + " tank water!");
-    }
+    // public void water() {
+    //     System.out.println("You refreshed " + getName() + "'s " + waterType + " tank water!");
+    // }
     @Override
     public void sleep() {
         super.sleep();
