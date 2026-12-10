@@ -2,8 +2,7 @@ public class Cat extends Pet {
     private String breed;
     private boolean hasBell;
 
-    public Cat(String name,
-               String breed, boolean hasBell) {
+    public Cat(String name, String breed, boolean hasBell) {
         super(name);
         this.breed = breed;
         this.hasBell = hasBell;

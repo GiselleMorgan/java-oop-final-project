@@ -1,8 +1,12 @@
+import java.util.ArrayList;
+import java.util.List;
+
 public class User{
     //class vars
     private String name;
     private int numberOfPets;
     private int strikes;
+     private List<Pet> pets = new ArrayList<>();
 
     //constructor for new user
     public User(String name){
@@ -14,11 +18,11 @@ public class User{
         this.numberOfPets = numberOfPets;
         this.strikes = strikes;
     }
-    //creates a new pet for this user
-    public Pet createPet(String petName, double weight){
+    // creates any kind of Pet (polymorphic)
+    public void addPet(Pet pet) {
+        pets.add(pet);
         numberOfPets++;
-        System.out.println(name + " adopted " + petName + "!");
-        return new Pet(petName);
+        System.out.println(name + " adopted " + pet.getName() + "!");
     }
 
     public void addStrike(){

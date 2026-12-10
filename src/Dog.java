@@ -1,19 +1,17 @@
 public class Dog extends Pet {
     private String breed;
-    private int barkVolume;
     private boolean knowsFetch;
 
     public Dog(String name,
-               String breed, int barkVolume, boolean knowsFetch) 
+               String breed, boolean knowsFetch) 
                {
         super(name);
         this.breed = breed;
-        this.barkVolume = barkVolume;
         this.knowsFetch = knowsFetch;
     }
     public void bark() {
         
-        System.out.println(getName() + " (U・ᴥ・U) barks at volume " + barkVolume + "/10: Woof!");
+        System.out.println(getName() + " (U・ᴥ・U) barks: Woof!");
     }
 
     @Override
@@ -35,13 +33,12 @@ public class Dog extends Pet {
     public String petInfo() {
     return "Dog{name='" + getName() +
            "', breed='" + breed +
-           "', barkVolume=" + barkVolume +
            ", knowsFetch=" + knowsFetch +
            "}";
 }
 
     public String getBreed() { return breed; }
-    public int getBarkVolume() { return barkVolume; }
+   
     public boolean isKnowsFetch() { return knowsFetch; }
 
 

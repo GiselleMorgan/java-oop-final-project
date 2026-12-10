@@ -1,4 +1,4 @@
-public class Pet{
+public abstract class Pet{
     //class vars (name, weight)
     //assigned by user
     private String name;
