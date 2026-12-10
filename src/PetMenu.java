@@ -15,8 +15,9 @@ public class PetMenu {
             System.out.println("2) Play");
             System.out.println("3) Sleep");
             System.out.println("4) Do something special");
+            System.out.println("5) Print your pet's information");
             if (pets.size() > 1) {
-                System.out.println("5) Switch pet");
+                System.out.println("6) Switch pet");
             }
             System.out.println("0) Quit");
             System.out.print("Choice: ");
@@ -29,7 +30,8 @@ public class PetMenu {
                 case 2:  pet.play();  break;
                 case 3:  pet.sleep(); break;
                 case 4:  pet.specialAction(); break;
-                case 5:  pet = choosePet(input, pets); break;
+                case 5:  System.out.println(pet.petInfo()); break;
+                case 6:  pet = choosePet(input, pets); break;
                 case 0:
                     running = false;
                     System.out.println("See you next time! " + pet.getName() + " will miss you.");

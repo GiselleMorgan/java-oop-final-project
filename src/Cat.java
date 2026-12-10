@@ -14,7 +14,7 @@ public void specialAction() {
 
     public void meow() {
         String bellSound = hasBell ? " (jingle jingle)" : "";
-        System.out.println(getName() + "(=^･ω･^=)" + bellSound + ": Meow~");
+        System.out.println(getName() + "(=^w^=)" + bellSound + ": Meow~");
     }   
 
     @Override

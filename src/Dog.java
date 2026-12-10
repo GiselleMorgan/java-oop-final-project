@@ -37,7 +37,7 @@ public class Dog extends Pet {
     public String petInfo() {
     return "Dog{name='" + getName() +
            "', breed='" + breed +
-           ", knowsFetch=" + knowsFetch +
+           "', knowsFetch=" + knowsFetch +
            "}";
 }
 @Override
