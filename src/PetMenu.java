@@ -6,7 +6,7 @@ public class PetMenu {
     // Keeps running until the user chooses to quit
     public static void run(Scanner input, User user) {
         List<Pet> pets = user.getPets();
-        Pet pet = pets.get(0);
+        Pet pet = pets.get(pets.size()-1);
         boolean running = true;
 
         while (running) {

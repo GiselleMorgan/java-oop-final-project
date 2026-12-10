@@ -25,7 +25,7 @@ public abstract class Pet{
         } else {
             hunger-=3;
         }
-        System.out.println(name + "snacks happily! Hunger: " + hunger);
+        System.out.println(name + " snacks happily!");
     }
 
      public void play() {
@@ -40,7 +40,7 @@ public abstract class Pet{
         } else {
             hunger+=2;
         }
-        System.out.println(name + " had fun playing with you! Energy: " + energy + ", Hunger: " + hunger);
+        System.out.println(name + " had fun playing with you!");
     }
 
     public void sleep(){ //sleeping adds 5 to energy, capping at 10
