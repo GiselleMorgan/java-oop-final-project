@@ -1,4 +1,6 @@
 public class Dog extends Pet {
+    //inherits name
+    //class vars
     private String breed;
     private boolean knowsFetch;
 
@@ -9,13 +11,14 @@ public class Dog extends Pet {
         this.breed = breed;
         this.knowsFetch = knowsFetch;
     }
+
     @Override
     public void specialAction() {
     bark();
 }
     public void bark() {
         
-        System.out.println(getName() + " (U・ᴥ・U) barks: Woof!");
+        System.out.println(getName() + " (U-_-U) barks: Woof!");
     }
 
     @Override

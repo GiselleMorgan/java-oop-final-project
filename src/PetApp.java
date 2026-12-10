@@ -104,13 +104,13 @@ public static void main(String[] args) {
         par5 = input.nextDouble();
         }
 
-        Pet pet; //polymorphic
+        Pet pet; //polymorphic variable that can refer to a Pet
     switch (choice) {
-    case 1:  pet = new Dog(petName, par1, par2);  break;
-    case 2:  pet = new Cat(petName, par1, par2);  break;
-    case 5:  pet = new Bird(petName,par3, par2, par4, par1); break;
-    case 3:  pet = new Bunny(petName, par3, par4, par5); break;
-    default: pet = new Fish(petName, par1, par6, par5); break;
+    case 1:  pet = new Dog(petName, par1, par2);  break; //create Dog obj
+    case 2:  pet = new Cat(petName, par1, par2);  break; //create Cat obj
+    case 5:  pet = new Bird(petName,par3, par2, par4, par1); break; //create Bird obj
+    case 3:  pet = new Bunny(petName, par3, par4, par5); break; //create Bunny obj
+    default: pet = new Fish(petName, par1, par6, par5); break; //create Fish obj
     
 }
     return pet;

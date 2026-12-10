@@ -1,5 +1,5 @@
 public abstract class Pet{
-    //class vars (name, weight)
+    //class vars
     //assigned by user
     private String name;
 
@@ -50,6 +50,7 @@ public abstract class Pet{
            energy+=5;
         }
     }
+    
     public abstract void specialAction();
 
     

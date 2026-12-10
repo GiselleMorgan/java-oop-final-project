@@ -5,7 +5,7 @@ public class User{
     //class vars
     private String name;
     private int numberOfPets;
-     private List<Pet> pets = new ArrayList<>();
+    private List<Pet> pets = new ArrayList<>();
 
     //constructor for new user
     public User(String name){
@@ -17,7 +17,7 @@ public class User{
         this.numberOfPets = numberOfPets;
         
     }
-    // creates any kind of Pet (polymorphic)
+    // creates any kind of Pet
     public void addPet(Pet pet) {
         pets.add(pet);
         numberOfPets++;
